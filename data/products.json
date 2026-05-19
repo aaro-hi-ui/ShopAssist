@@ -1,0 +1,502 @@
+[
+  {
+    "sku": "SKU-0001",
+    "name": "AquaBoom Waterproof Bluetooth Speaker",
+    "category": "Electronics",
+    "price_inr": 2499,
+    "in_stock": true,
+    "short_desc": "IPX7 waterproof Bluetooth 5.3 speaker with 12-hour battery and deep bass.",
+    "full_description": "The AquaBoom is a compact IPX7-rated waterproof Bluetooth speaker. Pair via Bluetooth 5.3 in seconds. Twin 5W drivers and a passive radiator deliver punchy bass for poolside and shower use. 12-hour playback at 60% volume. USB-C fast charge to full in 90 minutes.",
+    "specs": {"battery": "12 hr", "rating": "IPX7", "bluetooth": "5.3", "weight": "320 g", "color": "Black"}
+  },
+  {
+    "sku": "SKU-0002",
+    "name": "SonicWave Mini Bluetooth Speaker",
+    "category": "Electronics",
+    "price_inr": 1799,
+    "in_stock": true,
+    "short_desc": "Pocket-sized splash-resistant speaker with 8-hour battery.",
+    "full_description": "The SonicWave Mini is a take-anywhere splash-resistant (IPX5) Bluetooth speaker. Clip it on your bag with the built-in carabiner. 8-hour battery, USB-C charging, built-in mic for calls.",
+    "specs": {"battery": "8 hr", "rating": "IPX5", "bluetooth": "5.1", "weight": "180 g", "color": "Blue"}
+  },
+  {
+    "sku": "SKU-0003",
+    "name": "BassPro 360 Outdoor Speaker",
+    "category": "Electronics",
+    "price_inr": 4299,
+    "in_stock": true,
+    "short_desc": "360-degree sound, IPX6, party mode pairing with second unit.",
+    "full_description": "The BassPro 360 puts out 20W of 360-degree audio. IPX6 dust and water resistance. Pair two units in stereo via party-mode. 16-hour battery.",
+    "specs": {"battery": "16 hr", "rating": "IPX6", "bluetooth": "5.2", "weight": "650 g", "color": "Graphite"}
+  },
+  {
+    "sku": "SKU-0004",
+    "name": "EchoBean Wireless Earbuds",
+    "category": "Electronics",
+    "price_inr": 2899,
+    "in_stock": true,
+    "short_desc": "ANC earbuds with 30-hour total battery and ultra-low latency mode.",
+    "full_description": "EchoBean active-noise-cancelling earbuds with 6mm dynamic drivers. ENC dual mics for clear calls. 30-hour total battery with the charging case. Low-latency gaming mode at 60ms.",
+    "specs": {"battery": "6+24 hr", "anc": "Yes", "bluetooth": "5.3", "weight": "5 g per bud", "color": "White"}
+  },
+  {
+    "sku": "SKU-0005",
+    "name": "LumiCharge 65W GaN Charger",
+    "category": "Electronics",
+    "price_inr": 1999,
+    "in_stock": true,
+    "short_desc": "Compact 3-port GaN charger, 65W total, PD + QC fast charging.",
+    "full_description": "Tiny 65W GaN III charger with two USB-C PD ports and one USB-A QC port. Charges laptops, phones, and earbuds simultaneously. Foldable pins, BIS-certified for India.",
+    "specs": {"output": "65W", "ports": "2C + 1A", "tech": "GaN III", "weight": "120 g"}
+  },
+  {
+    "sku": "SKU-0006",
+    "name": "ChronoFit Smart Watch",
+    "category": "Electronics",
+    "price_inr": 3499,
+    "in_stock": true,
+    "short_desc": "1.85-inch AMOLED, SpO2, 100+ sports modes, 10-day battery.",
+    "full_description": "The ChronoFit is a 1.85-inch AMOLED smart watch with heart-rate, SpO2, sleep tracking, and 100+ sports modes. IP68 water resistance. 10-day battery with always-on display off.",
+    "specs": {"display": "1.85 AMOLED", "battery": "10 days", "rating": "IP68", "weight": "42 g"}
+  },
+  {
+    "sku": "SKU-0007",
+    "name": "PowerBank Slim 20000 mAh",
+    "category": "Electronics",
+    "price_inr": 1599,
+    "in_stock": true,
+    "short_desc": "20000 mAh PD power bank with 22.5W output and tri-output.",
+    "full_description": "Slim aluminium-bodied 20000 mAh power bank. 22.5W PD on USB-C, QC 3.0 on USB-A. Charges a phone fully in 25 minutes. BIS-certified.",
+    "specs": {"capacity": "20000 mAh", "output": "22.5W", "ports": "USB-C, 2x USB-A", "weight": "390 g"}
+  },
+  {
+    "sku": "SKU-0008",
+    "name": "ClearVoice USB-C Microphone",
+    "category": "Electronics",
+    "price_inr": 3299,
+    "in_stock": false,
+    "short_desc": "Plug-and-play cardioid USB-C condenser mic for streamers.",
+    "full_description": "Cardioid USB-C condenser microphone with built-in headphone jack for zero-latency monitoring. Plug-and-play on Mac, Windows, iPad. Comes with desktop stand and pop filter.",
+    "specs": {"pattern": "Cardioid", "rate": "24-bit/96kHz", "connector": "USB-C"}
+  },
+  {
+    "sku": "SKU-0009",
+    "name": "MoonLamp Smart RGB Bulb",
+    "category": "Electronics",
+    "price_inr": 599,
+    "in_stock": true,
+    "short_desc": "WiFi RGB smart bulb with Alexa and Google Home support.",
+    "full_description": "9W WiFi smart bulb with 16 million colours. Works with Alexa and Google Home. Schedules and routines via app. B22 base.",
+    "specs": {"power": "9W", "base": "B22", "wifi": "2.4 GHz", "colours": "16M"}
+  },
+  {
+    "sku": "SKU-0010",
+    "name": "AirMesh Laptop Stand",
+    "category": "Electronics",
+    "price_inr": 1099,
+    "in_stock": true,
+    "short_desc": "Aluminium ergonomic laptop stand, adjustable height.",
+    "full_description": "Solid aluminium laptop stand with 7 height adjustments and a mesh-vent back for thermal flow. Fits 11- to 17-inch laptops. Foldable for travel.",
+    "specs": {"material": "Aluminium", "max_size": "17 in", "weight": "780 g"}
+  },
+  {
+    "sku": "SKU-0011",
+    "name": "Stellar Stainless Steel French Press",
+    "category": "Home & Kitchen",
+    "price_inr": 1299,
+    "in_stock": true,
+    "short_desc": "1L double-walled steel French press, keeps coffee hot for 2 hours.",
+    "full_description": "1-litre double-walled 304 stainless steel French press. Keeps brewed coffee hot for up to 2 hours. Dual-mesh filter prevents grounds in the cup. Dishwasher safe.",
+    "specs": {"capacity": "1 L", "material": "SS 304", "filter": "Dual mesh"}
+  },
+  {
+    "sku": "SKU-0012",
+    "name": "Cast Iron Skillet 10-inch",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "in_stock": true,
+    "short_desc": "Pre-seasoned cast-iron skillet, induction and oven safe.",
+    "full_description": "Pre-seasoned 10-inch cast iron skillet. Works on gas, induction, and ovens up to 260C. Even heat distribution; develops a natural non-stick patina with use.",
+    "specs": {"diameter": "10 in", "weight": "2.2 kg", "induction": "Yes"}
+  },
+  {
+    "sku": "SKU-0013",
+    "name": "BambooGrip Cutting Board Set",
+    "category": "Home & Kitchen",
+    "price_inr": 899,
+    "in_stock": true,
+    "short_desc": "Set of 3 organic bamboo cutting boards with juice grooves.",
+    "full_description": "Three organic bamboo cutting boards in small / medium / large. Deep juice grooves and easy-grip handles. Naturally antibacterial.",
+    "specs": {"material": "Bamboo", "count": "3", "largest": "38 x 28 cm"}
+  },
+  {
+    "sku": "SKU-0014",
+    "name": "ThermoMug Insulated Travel Mug",
+    "category": "Home & Kitchen",
+    "price_inr": 749,
+    "in_stock": true,
+    "short_desc": "500ml vacuum-insulated mug, keeps hot 12 hrs and cold 24 hrs.",
+    "full_description": "Double-wall vacuum-insulated 500ml travel mug. Keeps liquids hot for 12 hours and cold for 24. Leak-proof flip lid. Fits standard car cup-holders.",
+    "specs": {"capacity": "500 ml", "hot": "12 hr", "cold": "24 hr", "weight": "320 g"}
+  },
+  {
+    "sku": "SKU-0015",
+    "name": "VelvetSheet 600TC Cotton Sheets",
+    "category": "Home & Kitchen",
+    "price_inr": 2799,
+    "in_stock": true,
+    "short_desc": "Queen-size 100% cotton 600 thread-count sheet set.",
+    "full_description": "Queen-size 600 thread-count Egyptian-cotton sheet set: 1 fitted sheet, 1 flat sheet, 2 pillow covers. Deep pockets fit mattresses up to 14-inch.",
+    "specs": {"size": "Queen", "tc": "600", "material": "Cotton", "pieces": "4"}
+  },
+  {
+    "sku": "SKU-0016",
+    "name": "CoreBlend Pro Stand Mixer",
+    "category": "Home & Kitchen",
+    "price_inr": 8999,
+    "in_stock": false,
+    "short_desc": "1000W stand mixer with 5L bowl, 6 speeds, dough hook included.",
+    "full_description": "Heavy-duty 1000W stand mixer with 5L stainless bowl, 6 variable speeds plus pulse. Includes flat beater, dough hook, and wire whisk.",
+    "specs": {"power": "1000W", "bowl": "5 L", "speeds": "6", "attachments": "3"}
+  },
+  {
+    "sku": "SKU-0017",
+    "name": "Urban Crew Cotton Tee",
+    "category": "Apparel",
+    "price_inr": 499,
+    "in_stock": true,
+    "short_desc": "100% combed cotton crew-neck tee, pre-shrunk.",
+    "full_description": "Soft 180gsm combed cotton crew tee. Pre-shrunk, tagless neck, side-seamed for shape retention. Available S to XXL.",
+    "specs": {"material": "Cotton", "gsm": "180", "fit": "Regular"}
+  },
+  {
+    "sku": "SKU-0018",
+    "name": "Trail Runner v3 Sneakers",
+    "category": "Apparel",
+    "price_inr": 3499,
+    "in_stock": true,
+    "short_desc": "Lightweight trail running sneakers with grippy rubber outsole.",
+    "full_description": "Trail Runner v3: breathable mesh upper, EVA midsole, 6mm lug rubber outsole for off-road grip. Reinforced toe cap. Available UK 5-11.",
+    "specs": {"weight": "280 g", "drop": "8 mm", "use": "Trail running"}
+  },
+  {
+    "sku": "SKU-0019",
+    "name": "Heritage Slim Jeans",
+    "category": "Apparel",
+    "price_inr": 1899,
+    "in_stock": true,
+    "short_desc": "Slim-fit indigo jeans with 2% elastane stretch.",
+    "full_description": "98% cotton / 2% elastane denim jeans with a slim leg from knee to ankle. Mid-rise waist, 5-pocket classic. Available 28 to 38.",
+    "specs": {"fit": "Slim", "rise": "Mid", "wash": "Dark indigo"}
+  },
+  {
+    "sku": "SKU-0020",
+    "name": "ThermaWeave Fleece Hoodie",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "in_stock": true,
+    "short_desc": "Brushed-back fleece hoodie with kangaroo pocket.",
+    "full_description": "330gsm brushed-back fleece pullover hoodie with double-lined hood and kangaroo pocket. Ribbed cuffs and hem. Unisex sizing S to XXL.",
+    "specs": {"gsm": "330", "lining": "Brushed fleece"}
+  },
+  {
+    "sku": "SKU-0021",
+    "name": "MeshMover Performance Tank",
+    "category": "Apparel",
+    "price_inr": 799,
+    "in_stock": true,
+    "short_desc": "Sweat-wicking mesh tank for training and running.",
+    "full_description": "Recycled polyester / spandex mesh tank with anti-odor finish. Drop-tail hem, drop-shoulder cut for unrestricted movement.",
+    "specs": {"material": "Recycled polyester", "fit": "Relaxed"}
+  },
+  {
+    "sku": "SKU-0022",
+    "name": "GripMax Pro Yoga Mat 6mm",
+    "category": "Sports & Fitness",
+    "price_inr": 1299,
+    "in_stock": true,
+    "short_desc": "6mm TPE yoga mat with non-slip texture and carrying strap.",
+    "full_description": "Double-layer 6mm TPE yoga mat with textured non-slip surface. Closed-cell to repel sweat. Includes carry strap. SGS-tested non-toxic.",
+    "specs": {"thickness": "6 mm", "material": "TPE", "size": "183 x 61 cm"}
+  },
+  {
+    "sku": "SKU-0023",
+    "name": "IronCore Adjustable Dumbbell Set",
+    "category": "Sports & Fitness",
+    "price_inr": 7499,
+    "in_stock": true,
+    "short_desc": "Adjustable dumbbells, 2.5 kg to 24 kg per side, dial-spin.",
+    "full_description": "Pair of dial-spin adjustable dumbbells. Each side adjusts from 2.5 kg to 24 kg in 2.5 kg increments. Replaces a full rack.",
+    "specs": {"range": "2.5-24 kg", "increment": "2.5 kg", "pieces": "Pair"}
+  },
+  {
+    "sku": "SKU-0024",
+    "name": "HydraFlask Insulated Bottle 750ml",
+    "category": "Sports & Fitness",
+    "price_inr": 999,
+    "in_stock": true,
+    "short_desc": "Vacuum-insulated 750ml bottle, BPA-free, leakproof.",
+    "full_description": "Stainless-steel vacuum-insulated 750ml bottle. Cold for 24 hours, hot for 12. Two-piece lid: spout cap + carry loop. BPA-free.",
+    "specs": {"capacity": "750 ml", "hot": "12 hr", "cold": "24 hr"}
+  },
+  {
+    "sku": "SKU-0025",
+    "name": "FlexBand Resistance Band Set",
+    "category": "Sports & Fitness",
+    "price_inr": 699,
+    "in_stock": true,
+    "short_desc": "5 latex resistance bands, 5 to 50 lb, with handles and door anchor.",
+    "full_description": "Set of 5 stackable latex resistance bands rated 5/10/20/30/50 lb. Includes two foam handles, ankle straps, door anchor, and carry bag.",
+    "specs": {"bands": "5", "max_resistance": "50 lb"}
+  },
+  {
+    "sku": "SKU-0026",
+    "name": "PaceTrack Bluetooth Jump Rope",
+    "category": "Sports & Fitness",
+    "price_inr": 1799,
+    "in_stock": true,
+    "short_desc": "Smart jump rope with rep counting and app sync.",
+    "full_description": "Smart jump rope with internal accelerometer. Counts skips, calories, and time. Syncs to the PaceTrack mobile app over Bluetooth. Adjustable length up to 3 m.",
+    "specs": {"connectivity": "BT 5.0", "battery": "30 days"}
+  },
+  {
+    "sku": "SKU-0027",
+    "name": "SkyRunner Foam Roller 33cm",
+    "category": "Sports & Fitness",
+    "price_inr": 899,
+    "in_stock": true,
+    "short_desc": "Medium-density foam roller for muscle recovery.",
+    "full_description": "33cm EPP foam roller with grid-pattern surface. Medium density suitable for daily recovery and trigger-point work.",
+    "specs": {"length": "33 cm", "diameter": "14 cm"}
+  },
+  {
+    "sku": "SKU-0028",
+    "name": "GlowRoutine Vitamin C Serum",
+    "category": "Beauty",
+    "price_inr": 999,
+    "in_stock": true,
+    "short_desc": "10% Vitamin C + ferulic acid brightening serum, 30ml.",
+    "full_description": "Stabilized 10% L-ascorbic acid with ferulic acid and Vitamin E. Brightens skin tone and supports collagen. Use AM, follow with sunscreen.",
+    "specs": {"size": "30 ml", "active": "Vit C 10%", "skin_type": "All"}
+  },
+  {
+    "sku": "SKU-0029",
+    "name": "PureGuard SPF 50 Sunscreen",
+    "category": "Beauty",
+    "price_inr": 549,
+    "in_stock": true,
+    "short_desc": "Lightweight mineral SPF 50 PA+++ sunscreen, no white cast.",
+    "full_description": "Non-greasy mineral SPF 50 PA+++ sunscreen with zinc oxide and niacinamide. No white cast on Indian skin tones. 50ml tube.",
+    "specs": {"spf": "50", "pa": "PA+++", "size": "50 ml"}
+  },
+  {
+    "sku": "SKU-0030",
+    "name": "DewLab Hyaluronic Serum",
+    "category": "Beauty",
+    "price_inr": 799,
+    "in_stock": false,
+    "short_desc": "Multi-weight hyaluronic acid serum for deep hydration.",
+    "full_description": "Five molecular weights of HA penetrate multiple skin layers for surface and deep hydration. Fragrance-free, suitable for sensitive skin.",
+    "specs": {"size": "30 ml", "active": "HA 1.5%"}
+  },
+  {
+    "sku": "SKU-0031",
+    "name": "BloomBalm Hydrating Lip Balm",
+    "category": "Beauty",
+    "price_inr": 199,
+    "in_stock": true,
+    "short_desc": "Shea + cocoa butter lip balm, lightly tinted.",
+    "full_description": "Beeswax-based lip balm with shea and cocoa butter. A whisper of rose tint. SPF 15.",
+    "specs": {"size": "4 g", "spf": "15"}
+  },
+  {
+    "sku": "SKU-0032",
+    "name": "MinusTan Gentle Face Wash",
+    "category": "Beauty",
+    "price_inr": 349,
+    "in_stock": true,
+    "short_desc": "Sulphate-free face wash with niacinamide for tan reduction.",
+    "full_description": "Sulphate-free gel face wash with 2% niacinamide and licorice extract. Reduces visible tan and evens skin tone over 4 weeks.",
+    "specs": {"size": "150 ml", "type": "Gel"}
+  },
+  {
+    "sku": "SKU-0033",
+    "name": "RootRevive Anti-Hairfall Shampoo",
+    "category": "Beauty",
+    "price_inr": 449,
+    "in_stock": true,
+    "short_desc": "Caffeine and biotin shampoo for thinning hair.",
+    "full_description": "Sulphate-free shampoo with caffeine, biotin, and saw palmetto. Strengthens follicles and reduces breakage. 300ml bottle.",
+    "specs": {"size": "300 ml"}
+  },
+  {
+    "sku": "SKU-0034",
+    "name": "NightVault Retinol Cream 0.5%",
+    "category": "Beauty",
+    "price_inr": 1299,
+    "in_stock": true,
+    "short_desc": "Encapsulated retinol night cream for fine lines.",
+    "full_description": "0.5% encapsulated retinol night cream with squalane and peptides. Reduces appearance of fine lines and improves texture. Use 2-3 times per week.",
+    "specs": {"size": "30 ml", "active": "Retinol 0.5%"}
+  },
+  {
+    "sku": "SKU-0035",
+    "name": "Voyager 30L Travel Backpack",
+    "category": "Accessories",
+    "price_inr": 2299,
+    "in_stock": true,
+    "short_desc": "Cabin-friendly 30L travel pack with laptop sleeve and rain cover.",
+    "full_description": "30L travel backpack with padded 15-inch laptop sleeve, anti-theft back pocket, water bottle holder, and included rain cover. Cabin-sized for most airlines.",
+    "specs": {"capacity": "30 L", "laptop": "15 in"}
+  },
+  {
+    "sku": "SKU-0036",
+    "name": "Compact Wallet RFID-Block",
+    "category": "Accessories",
+    "price_inr": 1199,
+    "in_stock": true,
+    "short_desc": "Slim leather bifold with RFID blocking.",
+    "full_description": "Full-grain leather slim bifold wallet with built-in RFID blocking. 6 card slots, 2 cash slots, ID window.",
+    "specs": {"material": "Leather", "rfid": "Yes"}
+  },
+  {
+    "sku": "SKU-0037",
+    "name": "Skyline Polarised Sunglasses",
+    "category": "Accessories",
+    "price_inr": 1599,
+    "in_stock": true,
+    "short_desc": "TR90 frame, UV400 polarised lenses.",
+    "full_description": "Lightweight TR90 frame with UV400 polarised lenses. Reduces glare for driving and outdoor sport.",
+    "specs": {"frame": "TR90", "uv": "UV400", "polarised": "Yes"}
+  },
+  {
+    "sku": "SKU-0038",
+    "name": "DayPack Mini Sling Bag",
+    "category": "Accessories",
+    "price_inr": 899,
+    "in_stock": false,
+    "short_desc": "Crossbody sling bag, water-resistant.",
+    "full_description": "Water-resistant ripstop nylon sling bag, three compartments. Fits phone, wallet, sunglasses. Adjustable strap for cross-body or shoulder.",
+    "specs": {"capacity": "2 L", "material": "Nylon"}
+  },
+  {
+    "sku": "SKU-0039",
+    "name": "TerraGlow LED Desk Lamp",
+    "category": "Electronics",
+    "price_inr": 1399,
+    "in_stock": true,
+    "short_desc": "Dimmable LED desk lamp with 5 colour temperatures and USB-A charging port.",
+    "full_description": "10W dimmable LED desk lamp with five colour temperatures (2700K-6500K) and ten brightness levels. Built-in USB-A 5V/1A port. Memory function recalls last setting.",
+    "specs": {"power": "10W", "temps": "5", "usb": "5V/1A"}
+  },
+  {
+    "sku": "SKU-0040",
+    "name": "ZenStream Aromatherapy Diffuser",
+    "category": "Home & Kitchen",
+    "price_inr": 1199,
+    "in_stock": true,
+    "short_desc": "Ultrasonic essential oil diffuser, 7-colour ambient light.",
+    "full_description": "300ml ultrasonic ceramic-finish diffuser with 7 colour ambient LED. Whisper-quiet, auto-shutoff when dry.",
+    "specs": {"capacity": "300 ml", "runtime": "10 hr"}
+  },
+  {
+    "sku": "SKU-0041",
+    "name": "PetiteBrew Single-Serve Coffee Maker",
+    "category": "Home & Kitchen",
+    "price_inr": 3299,
+    "in_stock": true,
+    "short_desc": "Compact 5-cup drip coffee maker with auto-keep-warm.",
+    "full_description": "650W compact drip coffee maker. 5-cup glass carafe with stay-warm plate. Reusable mesh filter.",
+    "specs": {"capacity": "5 cups", "power": "650W"}
+  },
+  {
+    "sku": "SKU-0042",
+    "name": "OutwardBound 2-Person Tent",
+    "category": "Sports & Fitness",
+    "price_inr": 4599,
+    "in_stock": true,
+    "short_desc": "Free-standing 2-person 3-season tent, 2.4 kg.",
+    "full_description": "Free-standing aluminium-pole 2-person 3-season tent. 2.4 kg packed weight. Two doors, two vestibules, 3000mm waterproof rating.",
+    "specs": {"capacity": "2 person", "weight": "2.4 kg", "waterproof": "3000 mm"}
+  },
+  {
+    "sku": "SKU-0043",
+    "name": "MoveLite Running Shorts",
+    "category": "Apparel",
+    "price_inr": 999,
+    "in_stock": true,
+    "short_desc": "5-inch unlined running shorts with stash pocket.",
+    "full_description": "5-inch inseam recycled-polyester running shorts. Elastic waistband with internal drawcord, hidden back stash pocket.",
+    "specs": {"inseam": "5 in", "lining": "None"}
+  },
+  {
+    "sku": "SKU-0044",
+    "name": "AeroPad Wireless Charging Pad",
+    "category": "Electronics",
+    "price_inr": 899,
+    "in_stock": true,
+    "short_desc": "Qi-certified 15W wireless charging pad with status LED.",
+    "full_description": "Qi-certified 15W wireless charging pad, slim profile, foreign-object detection, status LED. Includes 1m USB-C cable.",
+    "specs": {"output": "15W", "qi": "Yes"}
+  },
+  {
+    "sku": "SKU-0045",
+    "name": "PixelPal Action Camera 4K",
+    "category": "Electronics",
+    "price_inr": 6999,
+    "in_stock": true,
+    "short_desc": "4K/60fps action camera with EIS and 40m waterproof case.",
+    "full_description": "4K/60fps action camera with electronic image stabilisation. Comes with 40m waterproof housing, helmet mount, and bike mount.",
+    "specs": {"resolution": "4K/60", "waterproof": "40 m"}
+  },
+  {
+    "sku": "SKU-0046",
+    "name": "NestNook Memory Foam Pillow",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "in_stock": true,
+    "short_desc": "Contour memory-foam pillow with cooling gel layer.",
+    "full_description": "Contour-shaped memory foam pillow with cooling gel surface. Cervical support for back and side sleepers.",
+    "specs": {"material": "Memory foam"}
+  },
+  {
+    "sku": "SKU-0047",
+    "name": "PocketPedal Mini Exercise Bike",
+    "category": "Sports & Fitness",
+    "price_inr": 3999,
+    "in_stock": true,
+    "short_desc": "Under-desk pedal exerciser with LCD and 8 resistance levels.",
+    "full_description": "Compact under-desk pedal exerciser. LCD shows time, count, calories, distance. 8 resistance levels.",
+    "specs": {"levels": "8", "weight": "5.2 kg"}
+  },
+  {
+    "sku": "SKU-0048",
+    "name": "LeafLuxe Bamboo Pillowcase Set",
+    "category": "Home & Kitchen",
+    "price_inr": 999,
+    "in_stock": true,
+    "short_desc": "Pair of bamboo viscose pillowcases, cooling and soft.",
+    "full_description": "Pair of standard-size pillowcases in 100% bamboo viscose. Naturally cooling, hypoallergenic.",
+    "specs": {"size": "Standard", "material": "Bamboo viscose"}
+  },
+  {
+    "sku": "SKU-0049",
+    "name": "BoundlessReads Kindle-Style E-reader",
+    "category": "Electronics",
+    "price_inr": 5999,
+    "in_stock": false,
+    "short_desc": "6-inch glare-free 300ppi e-reader, weeks of battery.",
+    "full_description": "6-inch 300ppi e-paper e-reader with 17-LED front light, adjustable warmth, weeks of battery. 8 GB storage.",
+    "specs": {"display": "6 in 300ppi", "storage": "8 GB"}
+  },
+  {
+    "sku": "SKU-0050",
+    "name": "CitrusSnap Pocket Multitool",
+    "category": "Accessories",
+    "price_inr": 1299,
+    "in_stock": true,
+    "short_desc": "12-in-1 stainless multitool with sheath.",
+    "full_description": "12-in-1 stainless steel multitool: pliers, wire cutter, knife, screwdrivers, file, scissors, can/bottle opener. Includes nylon sheath.",
+    "specs": {"tools": "12", "material": "Stainless"}
+  }
+]
